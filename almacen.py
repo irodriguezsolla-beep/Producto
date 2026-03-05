@@ -51,7 +51,6 @@ class Almacen(Producto):
                     'Cantidade': producto.getcantidad(),
                     'Prezo': producto.getprecio()
                 })
-
         print("Productos guardados correctamente")
 
 
