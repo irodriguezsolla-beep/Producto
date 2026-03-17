@@ -1,7 +1,5 @@
 import csv
 from produtos import Producto
-
-
 class Almacen(Producto):
 
     def __init__(self, rutaficheiro):
